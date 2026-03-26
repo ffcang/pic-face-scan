@@ -1,0 +1,17 @@
+# InsightFace人脸提取程序依赖
+
+# 核心依赖
+numpy>=1.21.0
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+
+# InsightFace相关
+insightface>=0.7.3
+onnxruntime>=1.14.0
+onnxruntime-gpu>=1.14.0  # GPU支持（可选）
+
+# 图像处理
+Pillow>=8.0.0
+
+# 日志和工具
+tqdm>=4.60.0
